@@ -1,0 +1,2 @@
+bookingId,venueId,userId,date,finalPrice
+101,1,1,"27-08-2025",50000.0

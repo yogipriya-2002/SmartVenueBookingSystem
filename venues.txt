@@ -1,0 +1,4 @@
+id,name,location,type,price,capacity
+1,"Grand Palace","Hyderabad",Function Hall,50000.0,500
+2,"CoWork Hub","Bangalore",Workspace,500.0,20
+3,"TechPark Office","Chennai",To-Let,100000.0,50
